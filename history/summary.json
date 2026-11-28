@@ -4,16 +4,16 @@
     "url": "https://homarr.mateusfms.com/boards/default",
     "icon": "https://icons.duckduckgo.com/ip3/homarr.mateusfms.com.ico",
     "slug": "hommar",
-    "status": "down",
-    "uptime": "98.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "98.73%",
+    "status": "up",
+    "uptime": "98.66%",
+    "uptimeDay": "77.31%",
+    "uptimeWeek": "96.76%",
+    "uptimeMonth": "98.83%",
+    "uptimeYear": "98.66%",
     "time": 840,
-    "timeDay": 1866,
-    "timeWeek": 1128,
-    "timeMonth": 980,
+    "timeDay": 1526,
+    "timeWeek": 1097,
+    "timeMonth": 976,
     "timeYear": 840,
     "dailyMinutesDown": {
       "2026-01-09": 17,
@@ -50,7 +50,8 @@
       "2026-08-25": 417,
       "2026-09-27": 37,
       "2026-11-08": 119,
-      "2026-11-07": 66
+      "2026-11-07": 66,
+      "2026-11-28": 327
     }
   },
   {
